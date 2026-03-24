@@ -10,7 +10,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@aws-sdk/client-secrets-manager": "^3.409.0",
+    "@aws-sdk/client-secrets-manager": "^3.1015.0",
     "mysql": "^2.18.1"
   },
   "type": "module"
